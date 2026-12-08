@@ -14,3 +14,7 @@
 原始个人叙事见 [origin story](origin-story.md)，其中 FlowCredit 的反思是个人经验，不是本轮独立验证的用户效用研究。没有为了强化新理念而改写原有结论。
 
 **证据等级不能随叙事升级。** 上表不是新实验、不是统一统计样本，也不能把不同任务、模型、预算或分母合并成一个总成功率。
+
+## v2.0 补充
+
+此处历史案例保持原始叙事与分母；外部研究见 [LITERATURE](LITERATURE.md)。对六个项目的选择是目的性选样，不是因果估计。新增解析示例见 [FORMAL_MODEL](FORMAL_MODEL.md)，新实证协议 [RESEARCH_PROGRAM](RESEARCH_PROGRAM.md) 仍 NOT_RUN。

@@ -1,11 +1,12 @@
-# 阅读地图
+# v2.0 阅读地图
 
 | 层次 | 入口 |
 | --- | --- |
-| 原点 | [最初的转变](origin-story.md) · [v1.0 原始宪章](../history/2026-10-13_v1.0.md) |
-| 思想 | [v1.1 深化稿](../CHARTER.md) · [思想基础](FOUNDATIONS.md) |
-| 方法 | [实践指南](PRACTICE.md) · [可证伪研究计划](RESEARCH_PROGRAM.md) |
-| 证据 | [反例与适用边界](EVIDENCE.md) |
-| 设计 | [新版阅读页](../index.html) · [历史像素叙事页](../index.v1.html) · [历史设计语言](design-language.md) |
+| 使命与原则 | [宪章](../CHARTER.md) · [思想基础](FOUNDATIONS.md) |
+| 理论研究 | [文献与先行工作](LITERATURE.md) · [形式化模型](FORMAL_MODEL.md) |
+| 自我批判 | [反方审查](CRITIQUE.md) · [项目证据](EVIDENCE.md) |
+| 实践与验证 | [实践](PRACTICE.md) · [实验协议](RESEARCH_PROGRAM.md) |
+| 历史 | [原点](origin-story.md) · [v1.0](../history/2026-10-13_v1.0.md) · [v1.1](../history/v1.1/CHARTER.md) · [版本说明](../history/v1.1/README.archive.md) |
+| 展示 | [网页](../index.html) · [历史像素页](../index.v1.html) · [设计记录](design-language.md) |
 
-v1.1 仍待作者审阅。历史原文、图像、脚本与原始结论保留；不把哲学主张冒充实验结果。
+定向文献综合及解析例子已完成；新 Agent 实验、正式预注册与独立盲审尚未完成。历史证据与版本不改写。
