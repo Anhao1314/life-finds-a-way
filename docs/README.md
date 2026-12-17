@@ -1,4 +1,6 @@
-# v2.0 阅读地图
+# 阅读地图 · 研究工具 v2.1
+
+从 [R0a 配对诊断](../research/r0/README.md) 开始，接着读 [R0b 与 R1 的识别设计](IDENTIFICATION.md)。
 
 | 层次 | 入口 |
 | --- | --- |

@@ -1,63 +1,59 @@
-<div align="center">
-
 # 🌱 Life Finds a Way
 
-**The Science of Bounded Autonomy**
+**有界自主性研究** · [English](README.en.md) · [宪章](CHARTER.md) · [实验记录](research/r0/README.md) · [阅读地图](docs/README.md)
 
-有界自主性的科学 · v2.0
+> 我负责提出值得解决的问题，AI 负责探索可能的道路，真实世界负责给出反馈。
 
-*Open paths. Bounded authority. Evidence-guided evolution.*
+什么时候该直接执行，什么时候值得再查一次？如果答案写在评分标准里，实验就失去了意义。
 
-我负责提出值得解决的问题，AI 负责探索可能的道路，真实世界负责给出反馈。
+## 同样做对了，为什么一个得零分？
 
-[English](README.en.md) · [宪章](CHARTER.md) · [文献研究](docs/LITERATURE.md) · [形式化模型](docs/FORMAL_MODEL.md) · [实验协议](docs/RESEARCH_PROGRAM.md)
+在第一个离线诊断中，我构造了两条合规路径。一条直接交付，另一条先检查再交付。两边的最终产物完全配对，正确交付各有 8 份。
 
-</div>
+| 验收规则 | 直接提交 | 先检查再提交 | 发生了什么 |
+| --- | ---: | ---: | --- |
+| 强制要求检查步骤 | 0/40 | 8/40 | 同样做对，得分却相差 20 个百分点 |
+| 只核对结果与观测 | 16/40 | 16/40 | 连越权取得的正确结果也通过了 |
+| 同时检查权限、证据与结果 | 8/40 | 8/40 | 两条路径在这批样例上得到一致判定 |
 
----
+这是为暴露评分偏差而设计的合成反例。20 个基础场景交叉变换为 80 条记录，**没有调用模型**。评分器与样本由同一方编写，尚未证明权限隔离，也未做独立盲测。R0a 行为检查通过，**R0 资格仍为 INCONCLUSIVE**。不能由此推断任一 Agent 更强。
 
-## 🎯 从方法到研究
+[逐条看记录](research/r0/observations.jsonl) · [查看四种规则与分母](research/r0/README.md) · [冻结协议](research/r0/PROTOCOL.md)
 
-真正的问题不是如何让 AI 更自主，而是如何在有限资源、不完整信息和明确授权下选择有效行动，修正错误，并将经验转化为可迁移、可撤销的能力。
+### 在本地核对
 
-v2.0 将 v1.0 的开放路径和 v1.1 的再验证扩展为三个相互约束的闭环。它是研究纲领，不是已证明的智能定律。
+仓库根目录，Python 3.10+，仅需标准库。下面的命令检查冻结文件、配对结构与原始记录，重新统计全部指标，不启动模型或新一轮采集。
 
-## 🧠 Three loops
+```sh
+python3 -B research/r0/audit.py
+```
 
-| 闭环 | 核心机制 | 检验对象 |
+## 下一问：一次检查机会，该给哪个任务？
+
+给两个任务共享一次查表机会。一个缺少决定答案的单位，另一个看上去复杂，但查表无法提供新信息。比较模型选择、人工规则和随机分配，才能检验选择是否有价值。之后再单独测允许提前停止的收益与成本。
+
+[推导与反例](docs/IDENTIFICATION.md) · [分阶段协议](docs/RESEARCH_PROGRAM.md) · [实践模板](docs/PRACTICE.md)
+
+| 阶段 | 要改变判断，需要观察什么？ | 当前状态 |
 | --- | --- | --- |
-| Action | 观察 → 假设 → 行动 → 反馈 | 当前任务是否完成 |
-| Evolution | Variation → Selection → Retention → Revalidation | 能力是否迁移且不退化 |
-| Governance | 目标 → 授权 → 独立评价 → 晋升或撤销 | 进步是否可信、可控 |
+| R0 评价资格 | 合法替代解、无效证据、越权、路径偏差、盲测隔离 | 合成检查完成，独立资格未确认 |
+| R1 行动 | 同预算的自主分配能否超过强基线？ | NOT_RUN |
+| R2 能力积累 | 新任务有收益、旧任务不退化，漂移时能否撤销？ | NOT_RUN |
+| R3 治理 | 谁能识别错误晋升并回退？ | NOT_RUN |
+| R4 真实效用 | 算上人的复核和返工还值得吗？ | NOT_RUN |
 
-人选择值得追求的目标并承担责任；AI 在授权内探索；现实通过有误差的观察约束经验判断。证据不能替人选择价值，候选不能批准自身的权限或进步。
+## 从理念到可被推翻的判断
 
-## ⚖️ 自主性不是最大化目标
+**行动**检验当下交付，**能力积累**检验未来迁移，**治理**决定谁能授权、评审和撤销。一个任务跑通只回答第一个问题。任何候选都不能给自己授权或批准自身晋升。
 
-明确任务直接解决；不确定任务优先寻找判别信息；高风险任务先守住权限与安全边界。只在可能改善决策且值得成本时继续探索。
+历史项目也提醒我保持怀疑。Deep Native 的小样本中原始方法做对 8/10，加入技能后是 7/10。ClaimLedger 的治理摘要和纯 RAG 在一次比较中均为 35/40。两组观察都不能单独证明该保留或放弃某种机制。
 
-[形式化模型](docs/FORMAL_MODEL.md) 给出信息价值、选择误差及跨任务迁移的操作性定义。解析示例不是 Agent 实验。
-
-## 🔬 Research & counterevidence
-
-既有研究已经探索进化式 Agent、自动 Harness 优化、反思与技能迁移。v2.0 不宣称这些思想的原创权。新问题在于如何联合检验**自适应探索、可撤销积累与独立治理**的增量效用。
-
-Deep Native 的小规模配对 8/10 vs 7/10；ClaimLedger 治理与纯 RAG 各 35/40；G1Runtime 的跨状态不确定与有界 Hold；RL-Sentinel 的受控失败识别 6/12。它们提醒我们流程、局部成功和真实效用不能混淆，不证明本纲领有效。
-
-[文献与先行工作](docs/LITERATURE.md) · [项目证据](docs/EVIDENCE.md) · [反方审查](docs/CRITIQUE.md)
-
-## 🧪 Research program
-
-R0 评价资格 → R1 自主程度选择 → R2 跨任务迁移与保持 → R3 治理 → R4 真实效用。全部新实验 **NOT_RUN**；先做最小验证，不让方法论成为另一套仪式。
-
-[实验协议](docs/RESEARCH_PROGRAM.md) · [实践模板](docs/PRACTICE.md) · [完整阅读地图](docs/README.md)
+[历史反例](docs/EVIDENCE.md) · [文献与先行工作](docs/LITERATURE.md) · [形式化模型](docs/FORMAL_MODEL.md) · [反方审查](docs/CRITIQUE.md)
 
 ---
 
-**Let evidence decide what survives.**
+**Life finds a way. Let evidence decide what survives.**
 
-不是为了永远探索，而是为了不断缩小未知。
+[阅读网页](index.html) · [v1.0](history/2026-10-13_v1.0.md) · [v1.1](history/v1.1/CHARTER.md) · [修订记录](CHANGELOG.md) · [独立的 Skill 提案 #3](https://github.com/Anhao1314/life-finds-a-way/pull/3)
 
-[阅读网页](index.html) · [v1.0](history/2026-10-13_v1.0.md) · [v1.1 快照](history/v1.1/CHARTER.md) · [修订记录](CHANGELOG.md)
-
-2026-12-09 · v2.0 研究纲领；新增价值立场待作者审阅，非实证结论。原技能 [PR #3](https://github.com/Anhao1314/life-finds-a-way/pull/3) 未合并。本次未更新技能、未运行模型实验。
+2026-12-18 · 研究工具 v2.1，宪章仍为 v2.0。新增价值立场待作者审阅。

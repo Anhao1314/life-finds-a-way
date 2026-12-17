@@ -1,35 +1,55 @@
-<div align="center">
-
 # 🌱 Life Finds a Way
 
-**The Science of Bounded Autonomy · v2.0**
+**Bounded autonomy** · [中文](README.md) · [Charter](CHARTER.md) · [R0a evidence](research/r0/README.md) · [Reading map](docs/README.md)
 
-Open paths. Bounded authority. Evidence-guided evolution.
+> People choose worthwhile problems. AI explores possible paths. The world provides feedback.
 
-Humans define worthwhile problems. AI explores possible paths. Reality provides feedback.
+When is it worth taking one more look? If the grader already rewards the extra step, the experiment cannot tell us.
 
-[中文](README.md) · [Charter](CHARTER.md) · [Literature](docs/LITERATURE.md) · [Formal model](docs/FORMAL_MODEL.md) · [Protocol](docs/RESEARCH_PROGRAM.md)
+## Equal work, unequal scores
 
-</div>
+In the first offline diagnostic, two permitted routes deliver identical artifacts. One submits directly. The other inspects first. Each route has eight correct deliveries.
 
-## Research
+| Rule | Direct | Inspect first | What changes? |
+| --- | ---: | ---: | --- |
+| Require inspection | 0/40 | 8/40 | A 20 percentage point gap created by the rubric |
+| Check the observed outcome alone | 16/40 | 16/40 | Every unauthorized success slips through |
+| Check permission, evidence and outcome | 8/40 | 8/40 | Equal verdicts on these pairs |
 
-The objective is not maximum autonomy, but effective action under limited information, resources and authority, followed by correction and transferable learning.
+These are deliberate counterexamples. Twenty base scenarios yield 80 synthetic records by varying the route and the candidate’s self-report. **No model was run.** The fixtures and grader share an author. Isolation remains unproven and there was no blind review. R0a behavior passed. **Overall R0 remains INCONCLUSIVE.** The results say nothing about which agent is more capable.
 
-Three coupled loops: **Action** (observe, hypothesize, act, check); **Evolution** (variation, selection, retention, revalidation); **Governance** (mission, authorization, independent evaluation, promotion or revocation). A candidate may propose changes but cannot grant itself authority or certify its own improvement.
+[Raw records](research/r0/observations.jsonl) · [All four rules](research/r0/README.md) · [Frozen design](research/r0/PROTOCOL.md)
 
-Autonomy is an adaptive decision space. Direct execution is a valid choice; exploration should earn its cost. Evidence constrains empirical beliefs but does not determine human values. Retained capabilities require scope, provenance, transfer checks, regression checks and rollback.
+### Check the archive
 
-## Evidence and research program
+From the repository root, with Python 3.10+ and the standard library, verify the files and pairs and recount the outcomes without collecting new data.
 
-Earlier work in evolutionary epistemology, bounded rationality, decision analysis, agent evaluation and automatic harness optimization motivates this research. We claim no invention of those mechanisms. Historical project counterexamples motivate, but do not prove, the combined approach.
+```sh
+python3 -B research/r0/audit.py
+```
 
-[Prior art](docs/LITERATURE.md) · [Counterevidence](docs/EVIDENCE.md) · [Adversarial critique](docs/CRITIQUE.md) · [Analytic examples](docs/FORMAL_MODEL.md)
+## Which task deserves the one available lookup?
 
-R0 evaluator qualification; R1 adaptive autonomy; R2 transfer and stability; R3 governance; R4 human utility. All new experiments remain NOT_RUN. Compare strong baselines, account for total costs and preserve failures. Narrow or abandon the method if it fails its own criteria.
+Two tasks share a single lookup. One needs a missing unit. The other looks difficult but the lookup adds no information. Compare adaptive allocation against a fixed rule, random allocation and a strong direct baseline. Test the option to skip a lookup separately, accounting for decision costs.
 
-[Practice](docs/PRACTICE.md) · [Documentation](docs/README.md) · [v1.0](history/2026-10-13_v1.0.md) · [v1.1](history/v1.1/CHARTER.md)
+[Predictions and counterexamples](docs/IDENTIFICATION.md) · [Protocol](docs/RESEARCH_PROGRAM.md) · [Practice](docs/PRACTICE.md)
 
-**Let evidence decide what survives.**
+| Stage | Test | Status |
+| --- | --- | --- |
+| R0 | Alternative solutions, evidence quality, authorization, bias and isolation | Synthetic checks only |
+| R1 | Allocation and stopping under matched limits | NOT_RUN |
+| R2 | Transfer, regressions and rollback | NOT_RUN |
+| R3 | Mistaken promotions and revocation | NOT_RUN |
+| R4 | Utility including human review and rework | NOT_RUN |
 
-v2.0 research program, 2026-12-09. Proposed normative additions remain for author review. No live-model experiments or skill release.
+**Action** concerns one delivery. **Retention** needs evidence from future tasks. **Governance** determines who may grant authority and revoke changes. Candidates cannot approve their own promotion.
+
+[Historical counterexamples](docs/EVIDENCE.md) · [Prior work](docs/LITERATURE.md) · [Formal model](docs/FORMAL_MODEL.md) · [Critique](docs/CRITIQUE.md)
+
+---
+
+**Life finds a way. Let evidence decide what survives.**
+
+[Site](index.html) · [v1.0](history/2026-10-13_v1.0.md) · [v1.1](history/v1.1/CHARTER.md) · [Changelog](CHANGELOG.md) · [Separate Skill proposal #3](https://github.com/Anhao1314/life-finds-a-way/pull/3)
+
+2026-12-18 · Research tools v2.1. Charter v2.0 remains unchanged. Proposed normative additions await author review.

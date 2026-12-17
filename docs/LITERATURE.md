@@ -44,4 +44,6 @@
 
 自主搜索本身、外部验证、自我改写、经验迁移均已有研究。本文不主张发明新领域。拟检验的组合问题是：在同一个任务分布、同等权限与资源上限内，**自适应探索程度 + 可撤销的能力保留 + 独立治理** 能否相对强基线减少浪费和回归，并提升未来效用？需对各组件消融，避免把联合方法的收益任意归给某个机制。
 
-项目中的原始反例见 [EVIDENCE](EVIDENCE.md)。形式化与实验分别见 [FORMAL_MODEL](FORMAL_MODEL.md)、[RESEARCH_PROGRAM](RESEARCH_PROGRAM.md)。目前没有 LFAW v2.0 的实证结果。
+项目中的原始反例见 [EVIDENCE](EVIDENCE.md)。形式化与实验分别见 [FORMAL_MODEL](FORMAL_MODEL.md)、[RESEARCH_PROGRAM](RESEARCH_PROGRAM.md)。截至本节原始综述日期没有 LFAW v2.0 的实证结果。
+
+2026-12-18 补记。[R0a 合成诊断](../research/r0/README.md) 已运行。[补充阅读与研究定位](IDENTIFICATION.md) 讨论轨迹、终态和合法替代解。尚无模型能力增益证据。

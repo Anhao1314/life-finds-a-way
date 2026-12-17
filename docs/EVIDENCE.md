@@ -17,4 +17,8 @@
 
 ## v2.0 补充
 
-此处历史案例保持原始叙事与分母；外部研究见 [LITERATURE](LITERATURE.md)。对六个项目的选择是目的性选样，不是因果估计。新增解析示例见 [FORMAL_MODEL](FORMAL_MODEL.md)，新实证协议 [RESEARCH_PROGRAM](RESEARCH_PROGRAM.md) 仍 NOT_RUN。
+此处历史案例保持原始叙事与分母；外部研究见 [LITERATURE](LITERATURE.md)。对六个项目的选择是目的性选样，不是因果估计。新增解析示例见 [FORMAL_MODEL](FORMAL_MODEL.md)，当时的 [研究协议](RESEARCH_PROGRAM.md) 尚未执行。
+
+## 2026-12-18 · 评分诊断
+
+[R0a](../research/r0/README.md) 给出一个构造性反例。强制要求非必要步骤会在交付相同的两条路径之间制造 20 个百分点的通过率差。该结果说明评分偏差可以出现，不能估计现实发生率。
