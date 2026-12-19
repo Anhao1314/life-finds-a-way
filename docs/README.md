@@ -1,6 +1,12 @@
-# 阅读地图 · 研究工具 v2.1
+# 三种读法
 
-从 [R0a 配对诊断](../research/r0/README.md) 开始，接着读 [R0b 与 R1 的识别设计](IDENTIFICATION.md)。
+**我想先想想这个问题。** [过河的选择](../README.md) → [我最初写代码的经历](origin-story.md) → [经验怎样获得指挥下一次行动的权力](EXPERIENCE.md)
+
+**我想试着反驳它。** [人的哪一句话改变了结果](GUIDANCE.md) → [反方审查](CRITIQUE.md) → [怎样区分选路、预算和评分偏差](IDENTIFICATION.md)
+
+**我想自己动手。** [改写一条提示](PRACTICE.md) → [只读复核 R0a](../research/r0/README.md) → [查阅逐条记录](../research/r0/observations.jsonl)
+
+## 资料索引
 
 | 层次 | 入口 |
 | --- | --- |

@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1200 284" width="1200" height="284" role="img" aria-labelledby="scene">
+ <title id="scene">Two ways across a river. A footbridge upstream, a small boat downstream.</title>
+ <defs>
+  <clipPath id="frame"><rect width="1200" height="284" rx="18"/></clipPath>
+  <pattern id="water" width="146" height="51" patternUnits="userSpaceOnUse">
+   <path d="M7 11q19 4 35 0m8 17q14-4 37 0m28 9h17m-40-29h6" fill="none" stroke="#deeee1" stroke-width="2" opacity=".5"/>
+  </pattern>
+  <pattern id="grass" width="77" height="61" patternUnits="userSpaceOnUse">
+   <path d="M24 16l-3-6m8 5 3-4m27 32 4-7m-8 7-1-5" stroke="#99ae7f" stroke-width="2" opacity=".6"/>
+  </pattern>
+  <g id="pine">
+   <ellipse cx="8" cy="0" rx="18" ry="5" fill="#acbf8e"/>
+   <path d="M0 1V-22" stroke="#483e2d" stroke-width="4"/>
+   <path d="M0-60L-12-34H-7L-17-17H-11L-21-6H0Z" fill="#49775c"/>
+   <path d="M0-60L12-34H7L17-17H11L21-6H0Z" fill="#1f5046"/>
+  </g>
+  <g id="trees">
+    <use xlink:href="#pine" transform="translate(8 -20) scale(.85)"/>
+    <use xlink:href="#pine" transform="translate(43 -14) scale(1.16)"/>
+    <use xlink:href="#pine" transform="translate(19 4) scale(.74)"/>
+    <use xlink:href="#pine" transform="translate(76 2) scale(.82)"/>
+  </g>
+  <path id="river" d="M396-20C540 56 418 89 523 145S687 232 592 310H794C893 191 725 160 670 95S689 29 613-20Z"/>
+  <pattern id="planks" width="13" height="32" patternUnits="userSpaceOnUse">
+    <rect width="11" height="32" fill="#d3975e"/>
+  </pattern>
+ </defs>
+ <g clip-path="url(#frame)">
+  <rect width="1200" height="284" fill="#f4ecd0"/>
+  <path fill="#dce2b4" d="M0 0H396Q382 91 325 88C200 83 349 283 129 277L0 284ZM780 284Q909 226 882 175T1035 54L1000 0H1200V284Z"/>
+  <rect width="1200" height="284" fill="url(#grass)"/>
+  <g fill="none" stroke="#93a56c" stroke-width="2" opacity=".54">
+   <path d="M-1 205Q224 204 172 72T291-6M0 180Q174 174 146 79T200-10M-1 151Q149 147 115 52T168-20M1069-14C1225 101 922 109 989 209Q1028 280 861 290M1094-15C1263 103 962 131 1017 207Q1074 269 968 298M1143-9C1275 110 986 150 1045 200Q1109 264 1025 300"/>
+  </g>
+  <use xlink:href="#river" fill="#599da0" stroke="#fffaf0" stroke-width="19"/>
+  <use xlink:href="#river" fill="url(#water)" stroke="#468b92" stroke-width="3"/>
+  <path d="M484-10C595 74 450 95 630 183S688 269 673 302M540-9C636 40 487 72 673 171S733 272 723 297" stroke="#c0e1d8" opacity=".6" stroke-width="2" fill="none"/>
+  <g stroke-linecap="round" fill="none">
+   <path d="M258 195C354 195 316 69 439 69H687Q840 69 942 174" stroke="#8c7049" stroke-dasharray="6 12" stroke-width="6"/>
+   <path d="M258 195Q374 242 573 208M819 221Q871 230 942 174" stroke="#bd512d" stroke-dasharray="5 12" stroke-width="6"/>
+  </g>
+  <g fill="#69422b">
+   <rect x="435" y="50" width="252" height="38" rx="3"/>
+   <rect x="439" y="54" width="244" height="30" fill="url(#planks)"/>
+   <path d="M450 45h9v48h-9zm26 0h9v48h-9zm163 0h9v48h-9zm26 0h9v48h-9z"/>
+  </g>
+  <g transform="translate(675 212) rotate(6)">
+   <ellipse cy="6" rx="46" ry="16" fill="#36777d"/>
+   <path d="M-48 0Q-9-33 49 0Q-10 32-48 0" fill="#ac4628" stroke="#fff8dc" stroke-width="4"/>
+   <path d="M-17-12V12M16-12V12" stroke="#ffd798" stroke-width="6"/>
+   <path d="M-23-31L18 29M-20 29L23-31" stroke="#573d2c" stroke-width="4"/>
+  </g>
+  <use xlink:href="#trees" x="38" y="84"/><use xlink:href="#trees" x="98" y="118"/>
+  <use xlink:href="#pine" x="228" y="54"/><use xlink:href="#pine" x="409" y="175"/>
+  <use xlink:href="#trees" x="26" y="279"/><use xlink:href="#trees" x="380" y="305"/>
+  <use xlink:href="#trees" x="808" y="60"/><use xlink:href="#trees" x="1061" y="98"/>
+  <use xlink:href="#trees" x="1107" y="146"/><use xlink:href="#trees" x="1031" y="273"/>
+  <use xlink:href="#pine" x="1163" y="276"/><use xlink:href="#pine" x="819" y="167"/>
+  <circle cx="258" cy="195" r="13" fill="#173f38" stroke="#fff8e2" stroke-width="6"/>
+  <ellipse cx="945" cy="173" rx="20" ry="6" fill="#af9969"/>
+  <path d="M942 174V103" stroke="#3e3928" stroke-width="5"/>
+  <path d="M945 104l52 15-52 17Z" fill="#d84c27"/>
+ </g>
+</svg>
